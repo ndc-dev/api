@@ -8,7 +8,6 @@ dependencies = [
     "fastapi>=0.141.1",
     "gunicorn>=26.0.0",
     "ndc-parser>=0.1",
-    "orjson>=3.11.9",
     "uvicorn>=0.52.1",
     "uvicorn-worker>=0.4.0",
 ]
